@@ -1,0 +1,13 @@
+{
+  "autoload": {
+      "psr-4": {
+          "App\\Controllers\\": "app/controllers/",
+          "App\\Models\\": "app/Models/",
+          "App\\Routes\\": "app/routes/",
+          "App\\Providers\\": "app/providers/"
+      }
+  },
+  "require": {
+      "twig/twig": "^3.21"
+  }
+}

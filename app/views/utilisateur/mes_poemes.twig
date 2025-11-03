@@ -1,0 +1,32 @@
+{% extends "layout.twig" %}
+
+{% block title %}Mes poèmes{% endblock %}
+
+{% block content %}
+  <a href="/poeme/create" class="btn-retour">← Retour à la création</a>
+  <h1>Poèmes sauvegardés</h1>
+
+  {% if utilisateur %}
+    <p class="info-utilisateur">
+      Bonjour <strong>{{ utilisateur.username }}</strong> 👋🏽 —
+      (<em>{{ utilisateur.email }}</em>)
+    </p>
+  {% endif %}
+
+  {% if poemes is empty %}
+    <p>Aucun poème sauvegardé pour le moment.</p>
+  {% else %}
+    <ul class="liste-poemes">
+      {% for poeme in poemes %}
+        <li class="poeme-item">
+          <div class="contenu">{{ poeme.contenu }}</div>
+          <form method="POST" action="/poeme/delete">
+            <input type="hidden" name="poeme_id" value="{{ poeme.id }}">
+            <button type="submit" class="btn-supprimer">Supprimer</button>
+            <a href="/poeme/edit?id={{ poeme.id }}" class="btn-modifier">Modifier</a>
+          </form>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endblock %}

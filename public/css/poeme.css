@@ -1,0 +1,50 @@
+/* poeme.css */
+
+.zone-poeme {
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: turquoise;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.zone-poeme h2 {
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+  font-size: 2rem;
+  color: #333;
+}
+
+.zone-creation {
+  min-height: 150px;
+  border-radius: 8px;
+  font-size: 1.4rem;
+  line-height: 2.5rem;
+  padding: 1rem;
+  background-color: #fdfdfd;
+  margin-bottom: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.zone-creation:focus {
+  outline: none;
+  border-color: #8beeff00;
+  background-color: #ffffff;
+}
+
+#btn-sauvegarder {
+  padding: 1rem 1rem;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#btn-sauvegarder:hover {
+  background-color: #555;
+}

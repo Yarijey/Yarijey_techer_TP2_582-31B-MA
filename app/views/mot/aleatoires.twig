@@ -1,0 +1,10 @@
+{% extends "layout.twig" %}
+
+{% block content %}
+  <h2>40 mots aléatoires</h2>
+  <ul>
+    {% for mot in mots %}
+      <li>{{ mot.getTexte() }}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

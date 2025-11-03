@@ -1,0 +1,54 @@
+{% extends "layout.twig" %}
+
+{% block title %}Créer un poème{% endblock %}
+
+{% block content %}
+  <!-- Bouton retour -->
+  <a href="/poeme/create?anonyme=1" class="btn-retour">Nouveau poème (sans compte)</a>
+
+  <!-- Titre -->
+  <h1>Sélection de mots poème pour {{ utilisateur_username|default('Anonyme') }}</h1>
+
+  <!-- Grille de mots -->
+  <div class="conteneur_mot">
+    {% for mot in mots %}
+      <div class="mot" data-mot="{{ mot.getTexte() }}">
+        <p><strong>{{ mot.getTexte() }}</strong></p>
+      </div>
+    {% endfor %}
+  </div>
+
+  <!-- Zone de création du poème -->
+  <section class="zone-poeme">
+    <h2>Composer poème</h2>
+    <div id="zone-creation" class="zone-creation" contenteditable="true">
+      <!-- Les mots cliqués ici -->
+    </div>
+  </section>
+
+     <button id="btn-sauvegarder">Sauvegarder</button>
+
+  <!-- Formulaire modal -->
+<div id="form-utilisateur" class="modal">
+  <form id="form-sauvegarde" method="POST" action="/poeme/store">
+    <label>Username :
+      <input type="text" name="username" required>
+    </label>
+    <label>Email :
+      <input type="email" name="email" required>
+    </label>
+    <input type="hidden" name="contenu_poeme" id="contenu_poeme_input">
+    <input type="hidden" name="mots_selectionnes" id="mots_selectionnes_input">
+    <button type="submit">Sauvegarder le poème</button>
+  </form>
+</div>
+
+      <!-- Champs cachés -->
+      <input type="hidden" name="contenu_poeme" id="contenu_poeme_input">
+      <input type="hidden" name="mots_selectionnes" id="mots_selectionnes_input">
+    </form>
+  </div>
+
+  <!-- Script JS -->
+  <script src="/js/poeme.js"></script>
+{% endblock %}

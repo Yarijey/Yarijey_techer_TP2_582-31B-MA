@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}{{ title|default('Anthologie Poétique') }}{% endblock %}</title>
+
+  <!-- Liens CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- police Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body id="page-poeme">
+
+  <!-- HEADER -->
+  <header class="entete">
+    <div class="conteneur entete__contenu">
+      <h1 class="entete__titre">Création de poème à partir de mots aléatoires</h1>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main class="contenu-principal">
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="pied-de-page">
+    <p>© {{ "now"|date("Y") }} Yarijey Techer</p>
+  </footer>
+
+  <!-- SCRIPTS GLOBAUX -->
+  {% block scripts %}
+    
+  {% endblock %}
+</body>
+</html>

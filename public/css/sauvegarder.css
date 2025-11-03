@@ -1,0 +1,63 @@
+
+/* sauvegarde.css */
+
+#form-utilisateur {
+  display: none;
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -10%);
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  padding: 2rem;
+  z-index: 1000;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 400px;
+  border-radius: 12px;
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Titres */
+#form-utilisateur h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+/* Champs */
+#form-utilisateur label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+#form-utilisateur input[type="text"],
+#form-utilisateur input[type="email"] {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  line-height: 1rem;
+}
+
+/* Bouton */
+#form-utilisateur button {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.8rem;
+  background-color: #000;
+  color: yellow;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#form-utilisateur button:hover {
+  background-color: #444;
+}

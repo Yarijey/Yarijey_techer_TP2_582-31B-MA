@@ -1,0 +1,17 @@
+/* retour.css*/
+
+.btn-retour {
+  display: inline-block;
+  margin: 20px;
+  padding: 10px 15px;
+  background-color: #222;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btn-retour:hover {
+  background-color: #444;
+}

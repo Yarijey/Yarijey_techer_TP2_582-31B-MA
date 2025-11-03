@@ -1,0 +1,23 @@
+/* mot.css */
+
+.conteneur_mot {
+  display:grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 1rem;
+  padding: 0,5rem;
+}
+
+.mot {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.mot:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}

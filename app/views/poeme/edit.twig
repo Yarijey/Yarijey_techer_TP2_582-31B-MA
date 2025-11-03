@@ -1,0 +1,34 @@
+{% extends "layout.twig" %}
+
+{% block title %}Modifier le poème{% endblock %}
+
+{% block content %}
+  <a href="/utilisateur/poemes" class="btn-retour">← Retour à mes poèmes</a>
+  <h1>Modifier votre poème</h1>
+
+  <div class="conteneur_mot">
+    {% for mot in mots %}
+      <div class="mot" data-mot="{{ mot.getTexte() }}">
+        <p><strong>{{ mot.getTexte() }}</strong></p>
+      </div>
+    {% endfor %}
+  </div>
+
+  <section class="zone-poeme">
+    <h2>Composer votre nouveau poème</h2>
+    <form method="POST" action="/poeme/update">
+      <div id="zone-creation" class="zone-creation" contenteditable="true">{{ poeme.contenu }}</div>
+      <input type="hidden" name="nouveau_contenu" id="contenu_poeme_input">
+      <input type="hidden" name="poeme_id" value="{{ poeme.id }}">
+      <button type="submit" id="btn-sauvegarder">💾 Sauvegarder les modifications</button>
+    </form>
+  </section>
+
+  <script src="/js/poeme.js"></script>
+  <script>
+    document.querySelector("form").addEventListener("submit", function() {
+      const contenu = document.getElementById("zone-creation").innerText;
+      document.getElementById("contenu_poeme_input").value = contenu;
+    });
+  </script>
+{% endblock %}

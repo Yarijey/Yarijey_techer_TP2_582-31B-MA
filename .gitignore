@@ -1,0 +1,26 @@
+# === DEPENDANCES COMPOSER ===
+vendor/
+
+# === DEPENDANCES NODE ===
+node_modules/
+
+# === FICHIERS SYSTEME MAC ===
+.DS_Store
+
+# === FICHIERS TEMPORAIRES ===
+*.log
+*.tmp
+
+# === CACHE TWIG (optionnel) ===
+cache/
+
+# === ENVIRONNEMENT LOCAL ===
+.env
+.env.local
+
+# === IDE ET EDITEURS ===
+.vscode/
+.idea/
+
+# === SAUVEGARDES ===
+*.bak

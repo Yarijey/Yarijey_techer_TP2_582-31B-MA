@@ -1,0 +1,78 @@
+/* mes_poemes.css */
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #222;
+}
+
+.info-utilisateur {
+  font-size: 1rem;
+  color: #333;
+  margin-top: 0.5em;
+  margin-bottom: 1em;
+  font-family: "Open Sans", sans-serif;
+}
+
+.info-utilisateur strong {
+  color: #0078aa;
+}
+
+.info-utilisateur em {
+  color: #666;
+}
+
+.liste-poemes {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  line-height: 1rem;
+}
+
+.poeme-item {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.poeme-item .contenu {
+  font-size: 1.2rem;
+  line-height: 5rem;
+  white-space: pre-wrap;
+  color: #333;
+}
+
+.btn-supprimer {
+  background: #333;
+  color: turquoise;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-supprimer:hover {
+  background-color: #555;
+}
+
+.btn-modifier {
+  background: turquoise;
+  color: black;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-modifier:hover {
+  background-color: #555;
+}
